@@ -1,0 +1,6 @@
+{
+  "name": "CreditBuilder",
+  "description": "Alternative Cash-Flow Credit Scoring & Credit Passport for Micro-Merchants",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
