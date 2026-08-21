@@ -1,5 +1,6 @@
 import React from 'react';
-import { ShieldCheck, Code2, Linkedin, Github, Mail } from 'lucide-react';
+import { Code2, Linkedin, Github, Mail } from 'lucide-react';
+import { CreditBuilderLogo } from './CreditBuilderLogo';
 
 interface FooterProps {
   onNavigate: (view: string) => void;
@@ -12,11 +13,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           {/* Col 1: Brand & Purpose */}
           <div className="md:col-span-2 space-y-2">
-            <div className="flex items-center gap-2 text-white font-bold text-base font-mono">
-              <div className="w-6 h-6 rounded bg-emerald-500 flex items-center justify-center text-[#050B18]">
-                <ShieldCheck className="w-4 h-4 text-[#050B18]" strokeWidth={2.5} />
-              </div>
-              <span className="tracking-wider">CREDITBUILDER</span>
+            <div 
+              className="flex items-center gap-2 text-white font-bold text-base font-mono cursor-pointer group select-none w-fit"
+              onClick={() => onNavigate('landing')}
+              title="Return to Home"
+            >
+              <CreditBuilderLogo size={24} idPrefix="footer-logo" />
+              <span className="tracking-wider group-hover:text-emerald-400 transition-colors">CREDITBUILDER</span>
             </div>
             <p className="text-slate-400 text-xs leading-relaxed max-w-md">
               Alternative Cash-Flow Credit Scoring &amp; Credit Passport for Micro-Merchants.

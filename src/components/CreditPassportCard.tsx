@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import { CreditPassport, RiskGrade } from '../types';
+import { CreditBuilderLogo } from './CreditBuilderLogo';
 import { 
   ShieldCheck, 
   Award, 
@@ -161,8 +162,8 @@ export const CreditPassportCard: React.FC<CreditPassportCardProps> = ({
         {/* 1. DOCUMENT HEADER */}
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-5 border-b border-[#1E293B]">
           <div className="flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-xl bg-emerald-500 flex items-center justify-center shadow-lg shadow-emerald-950 text-[#050B18] shrink-0">
-              <ShieldCheck className="w-7 h-7 text-[#050B18]" strokeWidth={2.5} />
+            <div className="rounded-xl shadow-lg shadow-emerald-950/40 shrink-0">
+              <CreditBuilderLogo size={44} idPrefix="passport-doc-logo" />
             </div>
             <div>
               <div className="flex items-center gap-2">

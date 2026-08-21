@@ -1,6 +1,5 @@
 import React from 'react';
 import { 
-  ShieldCheck, 
   BarChart3, 
   FileSpreadsheet, 
   Sparkles, 
@@ -11,6 +10,7 @@ import {
   QrCode,
   ArrowRight
 } from 'lucide-react';
+import { CreditBuilderLogo } from './CreditBuilderLogo';
 
 interface NavbarProps {
   currentView: string;
@@ -47,18 +47,19 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Logo & Brand */}
+          {/* Logo & Brand - Home button */}
           <div 
             id="brand-logo"
-            className="flex items-center gap-3 cursor-pointer group select-none"
+            className="flex items-center gap-2.5 cursor-pointer group select-none"
             onClick={() => onNavigate('landing')}
+            title="CreditBuilder Home"
           >
-            <div className="w-9 h-9 rounded-lg bg-emerald-500 flex items-center justify-center font-bold text-[#050B18] shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform duration-200">
-              <ShieldCheck className="w-5 h-5 text-[#050B18]" strokeWidth={2.5} />
+            <div className="group-hover:scale-105 transition-transform duration-200 shadow-md shadow-emerald-950/40 rounded-lg">
+              <CreditBuilderLogo size={32} idPrefix="nav-logo" />
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-extrabold text-lg tracking-wider text-white font-mono">CREDITBUILDER</span>
+                <span className="font-extrabold text-lg tracking-wider text-white font-mono group-hover:text-emerald-400 transition-colors">CREDITBUILDER</span>
                 <span className="text-[10px] uppercase font-bold px-1.5 py-0.2 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
                   MVP
                 </span>
