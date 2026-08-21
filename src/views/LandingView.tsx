@@ -77,10 +77,10 @@ export const LandingView: React.FC<LandingViewProps> = ({
             </button>
           </div>
 
-          {/* Student Builders Credit Note */}
+          {/* Student Builder Credit Note */}
           <div className="pt-6 border-t border-[#1E293B] flex items-center justify-center gap-2 text-xs text-slate-400 font-mono">
             <Code2 className="w-4 h-4 text-emerald-400" />
-            <span>Built by <strong>Krish Goud &amp; Daksh Gupta</strong></span>
+            <span>Built by <strong>Krish Goud</strong></span>
           </div>
         </div>
       </div>

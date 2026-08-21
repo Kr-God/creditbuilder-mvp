@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, Lock, Code2, Sparkles, ArrowUpRight } from 'lucide-react';
+import { ShieldCheck, Code2, Linkedin, Github, Mail } from 'lucide-react';
 
 interface FooterProps {
   onNavigate: (view: string) => void;
@@ -22,11 +22,38 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               Alternative Cash-Flow Credit Scoring &amp; Credit Passport for Micro-Merchants.
               A concept prototype exploring non-traditional underwriting using deterministic 30-day transaction cadence.
             </p>
-            <div className="pt-1 flex items-center gap-3">
+            <div className="pt-1 flex flex-wrap items-center gap-3">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#0F172A] border border-[#1E293B] text-slate-300 font-mono text-[11px]">
                 <Code2 className="w-3.5 h-3.5 text-emerald-400" />
-                <span>Built by Krish Goud &amp; Daksh Gupta</span>
+                <span>Built by Krish Goud</span>
               </span>
+              <div className="flex items-center gap-2 text-slate-400">
+                <a
+                  href="https://www.linkedin.com/in/krishgoud/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn Profile"
+                  className="p-1 rounded hover:bg-[#0F172A] hover:text-emerald-400 transition-colors"
+                >
+                  <Linkedin className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href="https://github.com/Kr-God"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub Profile"
+                  className="p-1 rounded hover:bg-[#0F172A] hover:text-emerald-400 transition-colors"
+                >
+                  <Github className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href="mailto:krishgoud07@gmail.com"
+                  aria-label="Send Email"
+                  className="p-1 rounded hover:bg-[#0F172A] hover:text-emerald-400 transition-colors"
+                >
+                  <Mail className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </div>
 
@@ -81,7 +108,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <strong className="text-slate-400">Demo Prototype Disclaimer:</strong> CreditBuilder is a student-built prototype developed for educational and hackathon demonstration purposes. It does not provide financial advice, loan approvals, credit bureau reporting, KYC verification, or connection to real banking accounts. All calculations use simulated 30-day transaction samples.
           </div>
           <div className="text-[11px] text-slate-400 font-medium whitespace-nowrap">
-            CreditBuilder · Built by Krish Goud &amp; Daksh Gupta
+            CreditBuilder · Built by Krish Goud
           </div>
         </div>
       </div>

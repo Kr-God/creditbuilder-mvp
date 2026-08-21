@@ -41,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="bg-[#050B18] border-b border-[#1E293B] px-4 py-1.5 text-center text-xs text-emerald-400 flex items-center justify-center gap-2">
         <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         <span>
-          <strong className="text-white">Demo Application</strong> — Alternative Cash-Flow Scoring Concept for Micro-Merchants · Built by Krish Goud &amp; Daksh Gupta
+          <strong className="text-white">Demo Application</strong> — Alternative Cash-Flow Scoring Concept for Micro-Merchants · Built by Krish Goud
         </span>
       </div>
 

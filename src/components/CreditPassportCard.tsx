@@ -453,7 +453,7 @@ export const CreditPassportCard: React.FC<CreditPassportCardProps> = ({
           </div>
 
           <div className="text-center sm:text-right font-medium text-slate-400">
-            CreditBuilder · Built by Krish Goud &amp; Daksh Gupta
+            CreditBuilder · Built by Krish Goud
           </div>
         </div>
       </div>

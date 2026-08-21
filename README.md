@@ -121,18 +121,17 @@ CreditBuilder is implemented using the following technologies and libraries:
 
 ---
 
-### Builders
+### Builder
 
 CreditBuilder was developed by:
 
-- **Krish Goud**
-- **Daksh Gupta**
+- **Krish Goud** ([LinkedIn](https://www.linkedin.com/in/krishgoud/) · [GitHub](https://github.com/Kr-God))
 
 ---
 
 ### Origin
 
-CreditBuilder originated as a concept presented at the **Inceptia Hackathon** and was subsequently developed into a functional student-built MVP to demonstrate practical cash-flow underwriting mechanisms.
+CreditBuilder originated as a concept developed for the **Inceptia Hackathon** and was subsequently extended into a functional MVP by Krish Goud.
 
 ---
 

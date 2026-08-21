@@ -10,7 +10,11 @@ import {
   CheckCircle2, 
   AlertTriangle,
   Lightbulb,
-  ArrowRight
+  ArrowRight,
+  Linkedin,
+  Github,
+  Mail,
+  ExternalLink
 } from 'lucide-react';
 
 interface AboutViewProps {
@@ -56,7 +60,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           </div>
           <h3 className="text-lg font-bold text-white">Cash-Flow Underwriting Engine</h3>
           <p className="text-xs text-slate-300 leading-relaxed">
-            CreditBuilder analyzes 30 days of continuous transaction velocity, revenue consistency, liquidity safety buffers, and return flags. It synthesizes these behaviors into a transparent 300–850 CreditBuilder Demo Score and generates a digital Credit Passport with cryptographic QR verification.
+            CreditBuilder analyzes 30 days of continuous transaction velocity, revenue consistency, liquidity safety buffers, and return flags. It synthesizes these behaviors into a transparent 300–850 CreditBuilder Demo Score and generates a digital Credit Passport with QR verification.
           </p>
         </div>
       </div>
@@ -103,31 +107,68 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
             <div className="space-y-1">
               <h4 className="font-semibold text-sm text-white">Generate Verifiable Credit Passport</h4>
               <p className="text-xs text-slate-400 leading-relaxed">
-                A portable digital credential with a tamper-evident QR code is issued, allowing micro-lenders and NBFCs to verify the merchant’s financial reliability on demand.
+                A portable digital credential with a QR code is issued, allowing micro-lenders and NBFCs to verify the merchant’s financial reliability on demand.
               </p>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Project Attribution & Student Builders */}
-      <div className="bg-[#0F172A] border border-[#1E293B] rounded-2xl p-6 sm:p-8 shadow-xl space-y-4 text-center sm:text-left">
-        <div className="flex items-center justify-center sm:justify-start gap-2 text-emerald-400 font-semibold text-xs font-mono">
-          <Code2 className="w-4 h-4" />
-          <span>PROJECT CREDITS &amp; ATTRIBUTION</span>
+      {/* Project Attribution & About the Builder */}
+      <div className="bg-[#0F172A] border border-[#1E293B] rounded-2xl p-6 sm:p-8 shadow-xl space-y-6 text-left">
+        <div className="space-y-3">
+          <div className="flex items-center gap-2 text-emerald-400 font-semibold text-xs font-mono">
+            <Code2 className="w-4 h-4" />
+            <span>PROJECT CREDITS &amp; ATTRIBUTION</span>
+          </div>
+
+          <h3 className="text-xl font-bold text-white">Project History</h3>
+          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            CreditBuilder originated as a concept developed for the Inceptia Hackathon and was subsequently extended into a functional MVP by Krish Goud.
+          </p>
         </div>
 
-        <h3 className="text-xl font-bold text-white">Project Builders</h3>
-        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          CreditBuilder was developed by <strong>Krish Goud</strong> and <strong>Daksh Gupta</strong> as a student project exploring alternative cash-flow-based credit scoring for micro-merchants.
-        </p>
+        <div className="pt-4 border-t border-[#1E293B] space-y-4">
+          <h4 className="text-lg font-bold text-white">About the Builder</h4>
+          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Krish Goud is a Computer Engineering student interested in AI, software development, and building practical technology projects.
+          </p>
 
-        <div className="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-3">
-          <div className="px-3.5 py-2 rounded-xl bg-[#050B18] border border-[#1E293B] font-mono text-xs text-emerald-400 font-semibold">
-            Krish Goud
-          </div>
-          <div className="px-3.5 py-2 rounded-xl bg-[#050B18] border border-[#1E293B] font-mono text-xs text-emerald-400 font-semibold">
-            Daksh Gupta
+          <div className="pt-2 space-y-2">
+            <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider font-mono">
+              Connect with Krish
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href="https://www.linkedin.com/in/krishgoud/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-2 rounded-xl bg-[#050B18] border border-[#1E293B] hover:border-emerald-500/50 text-xs text-slate-200 hover:text-emerald-400 font-medium inline-flex items-center gap-2 transition-colors"
+              >
+                <Linkedin className="w-4 h-4 text-emerald-400" />
+                <span>LinkedIn</span>
+                <ExternalLink className="w-3 h-3 text-slate-500" />
+              </a>
+
+              <a
+                href="https://github.com/Kr-God"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-2 rounded-xl bg-[#050B18] border border-[#1E293B] hover:border-emerald-500/50 text-xs text-slate-200 hover:text-emerald-400 font-medium inline-flex items-center gap-2 transition-colors"
+              >
+                <Github className="w-4 h-4 text-emerald-400" />
+                <span>GitHub</span>
+                <ExternalLink className="w-3 h-3 text-slate-500" />
+              </a>
+
+              <a
+                href="mailto:krishgoud07@gmail.com"
+                className="px-3.5 py-2 rounded-xl bg-[#050B18] border border-[#1E293B] hover:border-emerald-500/50 text-xs text-slate-200 hover:text-emerald-400 font-medium inline-flex items-center gap-2 transition-colors"
+              >
+                <Mail className="w-4 h-4 text-emerald-400" />
+                <span>krishgoud07@gmail.com</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
